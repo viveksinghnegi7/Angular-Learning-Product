@@ -16,7 +16,5 @@ namespace Demo.Business.Contract
         Task<User> CreateUser(User user);
         Task<User> UpdateUser(User user);
         Task<User> DeleteUser(int userId);
-
-
     }
 }
